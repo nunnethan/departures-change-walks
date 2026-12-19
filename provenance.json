@@ -1,0 +1,11 @@
+{
+  "made": "2026-12-19",
+  "stationwalkRelease": "db-2026-12-09",
+  "stationwalkUrl": "https://github.com/nunnethan/StationWalk/releases/tag/db-2026-12-09",
+  "stationwalkSqliteSha256": "2d4c8d6a4d19d4ecc3143f801a365cc95c9e1857895957b15377a31970ae42cb",
+  "platforms": "platforms trains used at each station in the four weeks to 2026-12-19",
+  "stations": 1759,
+  "changeWalksSha256": "4e08c63b2e4e1dcb9ce5d678870eded1b1423a21c770fa200ec8ff79d5dfb925",
+  "licence": "Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Contains information from OpenStreetMap (https://www.openstreetmap.org/copyright), © OpenStreetMap contributors, made available under the Open Database License (ODbL)."
+}
